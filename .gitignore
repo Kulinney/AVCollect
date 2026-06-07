@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+*.json
+!.codex-plugin/plugin.json

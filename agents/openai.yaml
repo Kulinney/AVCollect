@@ -1,0 +1,4 @@
+interface:
+  display_name: "AVCollect"
+  short_description: "Organize AV/JAV downloads into actor/code media libraries."
+  default_prompt: "Use $avcollect to organize my AV/JAV downloads into actor/code folders with normalized filenames, metadata, cover art, extrafanart screenshots, alias merging, and fanart indexing."
